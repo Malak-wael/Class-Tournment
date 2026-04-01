@@ -1,0 +1,39 @@
+/* Timeline Container */
+.timeline {
+    position: relative;
+    padding-left: 20px;
+    border-left: 3px solid #e9ecef;
+}
+
+/* Timeline Item */
+.timeline-item {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.timeline-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Past Style */
+.timeline-item.past {
+    border-left: 5px solid #dc3545;
+}
+
+/* Score Badge */
+.score {
+    background: #0d6efd;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .teams {
+        margin-bottom: 10px;
+    }
+}
